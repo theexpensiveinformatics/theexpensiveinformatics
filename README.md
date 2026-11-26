@@ -1,5 +1,5 @@
 <a href="https://patelkrushang.com">
-  <img src="assets/header.gif" alt="Patel Krushang's avatar waving, with hello written around him in Indian languages. Hi, I'm Krushang, Solution Architect." width="100%">
+  <img src="assets/header.png" alt="The Gujarati letter ક (ka), the logo of Patel Krushang" width="100%">
 </a>
 
 I live in Ahmedabad and work as a Solution Architect at [Satat Technologies](https://erpnext.satat.tech/), where I lead the design of a complete digital lending system on [Frappe](https://frappe.io).
@@ -8,7 +8,7 @@ I joined Satat as a Flutter intern in December 2024, moved to Frappe when the co
 
 - 🔭 **Now:** a loan origination and management system (LOS / LMS) for an NBFC, a non-banking lender, in active development
 - 🤖 **Next:** an AI project to automate Frappe implementation, under development as [NextIQ](https://nextiq.in/)
-- 🏆 **Before:** five hackathon and app competition wins during my B.Tech in IT at Parul University
+- 🏆 **Before:** won three hackathons and an app competition during my B.Tech in IT at Parul University
 - 🚀 **Building a startup.** Say hello if you invest or build.
 - 📫 [hello@patelkrushang.com](mailto:hello@patelkrushang.com) · [LinkedIn](https://www.linkedin.com/in/0krushang/) · [Instagram](https://www.instagram.com/0krushang) · [patelkrushang.com](https://patelkrushang.com)
 
@@ -60,7 +60,7 @@ Company and client code is private, so each card below links to the full story o
   <tr>
     <td><a href="https://patelkrushang.com/krushak"><img src="assets/work/krushak.gif" alt="Four screens of a farming app, switching between all colours and only the green" width="100%"></a></td>
     <td><a href="https://patelkrushang.com/iid-website"><img src="assets/work/iid-website.gif" alt="Programme cards for an interior design institute in three layouts" width="100%"></a></td>
-    <td><a href="https://patelkrushang.com"><img src="assets/work/more.jpg" alt="Patel Krushang's avatar waving hello" width="100%"></a></td>
+    <td><a href="https://patelkrushang.com"><img src="assets/work/more.png" alt="The Gujarati letter ક (ka), the logo of Patel Krushang" width="100%"></a></td>
   </tr>
   <tr>
     <td valign="top">A simple Flutter app that carries a farmer's question to someone who can answer it.<br><sub><a href="https://patelkrushang.com/krushak">Read the story</a> · 2025</sub></td>

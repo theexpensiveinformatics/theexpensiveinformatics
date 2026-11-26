@@ -1,5 +1,5 @@
 <a href="https://patelkrushang.com">
-  <img src="assets/header.png" alt="Patel Krushang, Solution Architect, with his ક logo and hello written in Indian languages" width="100%">
+  <img src="assets/poster.png" alt="Patel Krushang, Solution Architect, with his ક logo and hello written in Indian languages" width="100%">
 </a>
 
 I live in Ahmedabad and work as a Solution Architect at [Satat Technologies](https://erpnext.satat.tech/), where I lead the design of a complete digital lending system on [Frappe](https://frappe.io).
@@ -60,7 +60,7 @@ Company and client code is private, so each card below links to the full story o
   <tr>
     <td><a href="https://patelkrushang.com/krushak"><img src="assets/work/krushak.gif" alt="Four screens of a farming app, switching between all colours and only the green" width="100%"></a></td>
     <td><a href="https://patelkrushang.com/iid-website"><img src="assets/work/iid-website.gif" alt="Programme cards for an interior design institute in three layouts" width="100%"></a></td>
-    <td><a href="https://patelkrushang.com"><img src="assets/work/more.png" alt="Patel Krushang's ક logo, with hello written in Indian languages" width="100%"></a></td>
+    <td><a href="https://patelkrushang.com"><img src="assets/work/poster.png" alt="Patel Krushang's ક logo, with hello written in Indian languages" width="100%"></a></td>
   </tr>
   <tr>
     <td valign="top">A simple Flutter app that carries a farmer's question to someone who can answer it.<br><sub><a href="https://patelkrushang.com/krushak">Read the story</a> · 2025</sub></td>
